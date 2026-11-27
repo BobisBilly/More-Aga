@@ -1,0 +1,10 @@
+{
+  "width": 64,
+  "height": 32,
+  "blacklist": "",
+  "emojis": {
+    "\uE000": {"names":["rainbow_aga", "gay_aga"],"frames":6,"frametime":3},
+    "\uE001": {"names":["blinking_aga", "blaga"],"frames":6,"frametime":2},
+    "\uE002": {"names":["talking_aga", "taaga"],"frames":2,"frametime":3}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "figura:font/emojis/more_aga_animated.png",
+      "ascent": 8,
+      "chars": [
+        "\uE000",
+        "\uE001",
+        "\uE002"
+      ]
+    }
+  ]
+}

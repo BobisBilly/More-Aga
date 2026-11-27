@@ -1,0 +1,15 @@
+{
+    "pack": {
+        "pack_format": 46,
+        "description": [
+            {
+                "text": "Adds more "
+            },
+            {
+                "text": "",
+                "font": "figura:emoji_face_misc",
+                "color": "white"
+            }
+        ]
+    }
+}
